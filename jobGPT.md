@@ -1,0 +1,1 @@
+an AI powered tool to generate context for communications
